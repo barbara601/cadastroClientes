@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+    <main>
+        <button id="toggle">☀︎</button>
+        <h1>Cadastro de Clientes</h1>
+        <form>
+            <label for="nome">Nome:</label>
+            <input id="nome" type="text" name="nome" required>
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="email" required>
+            <button id="add" type="button">Cadastrar</button>
+        </form>
+        <ul id="listaClientes"></ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
